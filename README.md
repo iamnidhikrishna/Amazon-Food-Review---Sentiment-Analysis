@@ -9,9 +9,10 @@ This NLP project analyzes food product reviews from Amazon to predict sentiment 
 3. HuggingFace Sentiment Pipeline (distilbert-base-uncased-finetuned-sst-2-english)
 
 ## Dataset
-- Source: Amazon Fine Food Reviews
-- Sample Size: 1000 reviews from `Reviews.csv`
+- Source: [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
+- Sample Size: First 1000 reviews from `Reviews.csv` were used
 - Features used: `Score`, `Summary`, `Text`, `HelpfulnessNumerator`, etc.
+- Note: The full dataset is large and cannot be included in the repository. Please download it manually from Kaggle and place `Reviews.csv` in the project root or `data/` directory.
 
 ## Performance
 - VADER and RoBERTa sentiment scores were compared against actual star ratings.
@@ -19,8 +20,8 @@ This NLP project analyzes food product reviews from Amazon to predict sentiment 
 - Visual comparisons included bar plots and scatter comparisons of sentiment scores.
 
 ## Files
-- `amazon-food-sentiment.ipynb` – Contains full implementation of data loading, preprocessing, model execution, and visualization
-- `Reviews.csv` – Sample of the dataset used for testing
+- `amazon-food-sentiment.ipynb` – Full notebook with data loading, preprocessing, sentiment modeling, and visualizations
+- `data/Reviews.csv` – Not included; must be downloaded from Kaggle
 
 ## How to Run
 1. Clone the repository:
@@ -31,23 +32,25 @@ cd amazon-food-review-sentiment
 
 ```
 
-2. Install dependencies:
+2. Download the dataset:
+- Go to https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+- Download `Reviews.csv`
+- Place it in the root folder or inside a `data/` directory
+
+3. Install dependencies:
 ```
 
 pip install -r requirements.txt
 
 ```
 
-3. Run the notebook:
+4. Run the notebook:
 ```
 
 jupyter notebook amazon-food-sentiment.ipynb
 
 ```
-Or use Google Colab if running locally is resource-heavy
 
 ## Requirements
-See `requirements.txt` for the list of Python packages used in this project.
-
-
+See `requirements.txt` for the list of dependencies.
 
